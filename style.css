@@ -199,3 +199,69 @@ h1 {
     justify-content: flex-end;
   }
 }
+
+/* Toggle Button */
+.theme-toggle {
+  text-align: right;
+  margin-bottom: 10px;
+}
+.theme-toggle button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #667eea;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.theme-toggle button:hover {
+  background: #764ba2;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: linear-gradient(135deg, #1f1f1f, #121212);
+}
+
+body.dark-mode .container {
+  background: #222;
+  color: #eee;
+}
+
+body.dark-mode h1 {
+  color: #eee;
+}
+
+body.dark-mode #taskList li {
+  background: #333;
+  color: #ddd;
+}
+
+body.dark-mode #taskList li.completed {
+  background: #444;
+  color: #888;
+}
+
+body.dark-mode .input-box input {
+  background: #2c2c2c;
+  color: #eee;
+  border: 2px solid #555;
+}
+body.dark-mode .input-box input:focus {
+  border-color: #999;
+}
+
+body.dark-mode .input-box button,
+body.dark-mode .theme-toggle button {
+  background: #444;
+  color: #eee;
+}
+body.dark-mode .input-box button:hover,
+body.dark-mode .theme-toggle button:hover {
+  background: #555;
+}
+
+body.dark-mode .task-text .timestamp {
+  color: #aaa;
+}
